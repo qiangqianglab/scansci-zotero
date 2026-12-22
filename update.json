@@ -3,13 +3,13 @@
     "scansci-pdf@zhuzhiqiang.local": {
       "updates": [
         {
-          "version": "0.3.2",
-          "update_link": "https://github.com/qiangqianglab/scansci-zotero/releases/download/v0.3.2/scansci.xpi",
-          "update_hash": "sha256:a027cffeab19be0c909276a120aa73f91b1f363cd0b296d0ff5e7f8f399cf9bb",
+          "version": "0.3.3",
+          "update_link": "https://github.com/qiangqianglab/scansci-zotero/releases/download/v0.3.3/scansci.xpi",
+          "update_hash": "sha256:82ea22abf76bc0018fbe3dc88d7c70f9661355cc8af3c6f1fbb2b7c1ea09f5e5",
           "applications": {
             "zotero": {
               "strict_min_version": "7.0",
-              "strict_max_version": "10.0.*"
+              "strict_max_version": "11.*"
             }
           }
         }

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.3
+
+- Declare Zotero 11 compatibility while retaining Zotero 7-10 support.
+- Resolve the active menu window via `documentGlobal` on Zotero 11, with older-platform fallbacks.
+- Use the menu's selected items on Zotero 11 without falling back to a different library tab.
+
 ## 0.3.2
 
 - Prefer the exact PDF path reported by scansci-pdf instead of selecting an unrelated recent file.

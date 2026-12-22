@@ -6,7 +6,7 @@ cd "$(dirname "$0")"
 VERSION="$(tr -d '[:space:]' < VERSION)"
 ADDON_ID="scansci-pdf@zhuzhiqiang.local"
 MIN_VERSION="7.0"
-MAX_VERSION="10.0.*"
+MAX_VERSION="11.*"
 UPDATE_LINK="https://github.com/qiangqianglab/scansci-zotero/releases/download/v${VERSION}/scansci.xpi"
 
 perl -0pi -e "s/\"version\":\\s*\"[^\"]+\"/\"version\": \"$VERSION\"/" manifest.json

@@ -60,8 +60,12 @@ var ScansciPDFPlugin = {
               }
             },
             onCommand: (event, context) => {
-              let win = event?.target?.ownerGlobal || Zotero.getMainWindow();
-              let items = context?.items ? Array.from(context.items) : null;
+              let win = event?.target?.documentGlobal
+                || event?.target?.ownerGlobal
+                || event?.target?.ownerDocument?.defaultView
+                || Zotero.getMainWindow();
+              let items = context?.items ? Array.from(context.items)
+                : this.isZotero11OrLater() ? [] : null;
               this.runCommand(win, items);
             }
           }
@@ -88,6 +92,10 @@ var ScansciPDFPlugin = {
 
   isZotero10OrLater() {
     return parseInt(Zotero.version, 10) >= 10;
+  },
+
+  isZotero11OrLater() {
+    return parseInt(Zotero.version, 10) >= 11;
   },
 
   ensureDefaultPrefs() {
